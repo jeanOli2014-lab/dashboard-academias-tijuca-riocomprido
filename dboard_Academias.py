@@ -143,7 +143,7 @@ if not df_mapa.empty:
     )
 
 # Tabela detalhada
-st.subheader("Detalhamento dos Estabelecimentos (01_ACADEMIAS)")
+st.subheader("Detalhamento dos Estabelecimentos (01 ACADEMIAS)")
 cols_exibir = [
     "ID",
     "Bairro",
