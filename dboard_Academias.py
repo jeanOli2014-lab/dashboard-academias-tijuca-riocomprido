@@ -135,7 +135,7 @@ df_mapa = df_mapa[
     & df_mapa["Longitude"].between(-43.8, -43.0)
 ]
 if not df_mapa.empty:
-    st.subheader("Distribuição Geográfica (Coordenadas Válidas)")
+    st.subheader("Distribuição Geográfica ")
     st.map(
         df_mapa.rename(columns={"Latitude": "lat", "Longitude": "lon"})[
             ["lat", "lon"]
@@ -143,7 +143,7 @@ if not df_mapa.empty:
     )
 
 # Tabela detalhada
-st.subheader("Detalhamento dos Estabelecimentos (01 ACADEMIAS)")
+st.subheader("Detalhamento dos Estabelecimentos - ACADEMIAS")
 cols_exibir = [
     "ID",
     "Bairro",
@@ -161,7 +161,7 @@ cols_exibir = [
 st.dataframe(df_filt[cols_exibir], use_container_width=True, hide_index=True)
 
 # Presença digital
-st.subheader("Presença Digital (05 PRESENCA DIGITAL)")
+st.subheader("Presença Digital ")
 df_pres_filt = df_pres[df_pres["Bairro"].isin(bairros_sel)].copy()
 cols_pres = [
     "ID",
