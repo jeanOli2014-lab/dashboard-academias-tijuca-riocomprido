@@ -8,7 +8,6 @@ st.set_page_config(
     layout="wide",
 )
 
-# Caminho principal da pasta do projeto de extensão no Windows
 BASE_DIR = Path(
     r"G:\Unicarioca\26-2\SM262207  PROJETO DE EXTENSÃO EM CIÊNCIA DE DADOS 20262"
 )
